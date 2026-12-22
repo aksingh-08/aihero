@@ -6,4 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "gitsource>=0.0.5",
+    "groq>=1.7.0",
+    "minsearch>=0.2.0",
+    "python-dotenv>=1.2.4",
 ]
